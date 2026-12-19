@@ -39,7 +39,6 @@ def cord_channel(y):
         bore=bore.union(block(x,y,H-3.95,3.8,4.8,H+2,1.7))
     return bore
 
-
 def front():
     # Thin shadow line at the join. The flat land under the cell stays uninterrupted.
     a = disc(R,0,SEAM).edges('<Z').fillet(5.35).edges('>Z').chamfer(.22)
@@ -143,8 +142,7 @@ def verify(parts, refs):
     plug = block(0,EDGE-1.8-7.5,PORT_Z-4,11,15,PORT_Z+4)
     clear('plug',[plug],all_items)
     # Movement along Y and straight approach of the switch through the rear seam.
-    slider = block(-21,-1,12.2,3.4,5.7,14.6)
-    clear('switch travel',[slider],{n:v for n,v in parts.items()})
+    clear('switch travel',[block(-21,-1,12.2,3.4,5.7,14.6)],parts)
     clear('switch insertion',[block(-16.8,-1,0,5,8.5,15.7),block(-21,-1,0,3.4,5.7,14.6)],
           {'rear':parts['rear']})
     # Two simulated 0.8 mm high leads from the BAT pads. Keep the tray continuous.
@@ -156,17 +154,17 @@ def verify(parts, refs):
     clear('optical axes',[disc(.65,15.46,22,x,LED_Y) for x in LED_X],parts)
     # Check approach from the rear with the switch in the saddle and the cap fitted.
     fixed = {n:all_items[n] for n in ['front','tray','cell','sense','usb']}
-    for dz in (8,4,2,1,.5,.25):
+    approach = [8,4,2,1,.5,.25]
+    for dz in approach:
         moving = [all_items[n].translate((0,0,dz)) for n in ['rear','cover','switch_body','slider']]
         clear('approach '+str(dz),moving,fixed)
     return dict(pairs=len(pairs),plug_mm=[11,8,15],slider_travel_mm=3,lead_height_mm=.8,
-                optical_pitch_mm=round(LED_X[1]-LED_X[0],4),approach_samples_mm=[8,4,2,1,.5,.25,0])
+                optical_pitch_mm=round(LED_X[1]-LED_X[0],4),approach_samples_mm=approach+[0])
 
 def build():
     parts = assembly()
     refs = references()
     checks = verify(parts,refs)
-    print('Envelope checks',checks)
     # Take the test section directly from the finished rim. The flat cut ends face the bed.
     coupon = parts['rear'].intersect(block(0,-21,6,19,8,22)).rotate((0,0,0),(1,0,0),-90)
     prints = dict(front=parts['front'],tray=parts['tray'],
