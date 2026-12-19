@@ -1,0 +1,74 @@
+{
+  "scope": "Nominal rigid geometry only. Excludes supports and physical tolerances.",
+  "solids": 13,
+  "checks": {
+    "pairs": 78,
+    "plug_mm": [
+      11,
+      8,
+      15
+    ],
+    "slider_travel_mm": 3,
+    "lead_height_mm": 0.8,
+    "optical_pitch_mm": 11.7348,
+    "approach_samples_mm": [
+      8,
+      4,
+      2,
+      1,
+      0.5,
+      0.25,
+      0
+    ]
+  },
+  "meshes": {
+    "front": {
+      "quantity": 1,
+      "facets": 11220,
+      "size_mm": [
+        44.0,
+        44.0,
+        11.65
+      ]
+    },
+    "tray": {
+      "quantity": 1,
+      "facets": 5724,
+      "size_mm": [
+        36.821,
+        37.5,
+        4.45
+      ]
+    },
+    "rear": {
+      "quantity": 1,
+      "facets": 18586,
+      "size_mm": [
+        43.934,
+        44.0,
+        12.6
+      ]
+    },
+    "cup": {
+      "quantity": 3,
+      "facets": 3788,
+      "size_mm": [
+        18.0,
+        18.0,
+        1.95
+      ]
+    },
+    "usb_test": {
+      "quantity": 1,
+      "facets": 1604,
+      "size_mm": [
+        19.0,
+        12.277,
+        5.0
+      ]
+    }
+  },
+  "p0_mm3": 12067.93,
+  "p1_mm3": 10842.36,
+  "reduction_percent": 10.16
+}
