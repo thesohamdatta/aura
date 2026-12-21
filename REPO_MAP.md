@@ -1,36 +1,27 @@
-# Aura Repository Map
+# Aura repository map
 
-## Repositories
+## Product areas
 
-| Path | Git root | Purpose |
-|---|---|---|
-| parent repository | parent root | Hardware, firmware, backend, Android app, deployment, top-level docs |
+| Area | Entry point | Contents |
+| --- | --- | --- |
+| Firmware | [Board guide](firmware/readme.md) | Pendant firmware for the XIAO ESP32-S3 Sense |
+| Backend | [Setup](backend/README.md) and [module index](backend/INDEX.md) | FastAPI service |
+| Android | [App status](app/README.md) | Companion app host |
+| Hardware | [Enclosure guide](hardware/README.md) | Consumer design, earlier revisions, and fit-check files |
 
-Confirm the root before commits:
-
-```powershell
-git rev-parse --show-toplevel
-```
-
-## Product Areas
-
-| Area | Path | Current role |
-|---|---|---|
-| Firmware | `firmware/` | Pendant firmware |
-| Backend | `backend/` | AI backend |
-| Android app | `app/` | Companion app |
-| Hardware | `hardware/` | Physical build assets |
-| Agent docs | `AGENTS.md`, `docs/agentic-sdlc.md`, `docs/adr/`, `MARKDOWN_ENGINEERING.md` | Agent navigation and operating rules |
-
-## Documentation Truth
+## Project documents
 
 | Need | Source |
 |---|---|
 | Agent rules | [AGENTS.md](AGENTS.md) |
-| Repository paths | [REPO_MAP.md](REPO_MAP.md) |
 | Project terms | [CONTEXT.md](CONTEXT.md) |
 | Agent workflow | [docs/agentic-sdlc.md](docs/agentic-sdlc.md) |
 | Hard-to-reverse decisions | [docs/adr/](docs/adr/) |
+| Work plans | [Omi cleanup](docs/work/omi-surface-cleanup-plan.md) |
 | Markdown maintenance | [MARKDOWN_ENGINEERING.md](MARKDOWN_ENGINEERING.md) |
+| Maintenance history | [Documentation lessons](docs/maintenance/learnings.md) |
 
-One fact has one owner. Other documents link to that owner.
+## Project images
+
+Use [brand artwork](docs/assets/brand/) for Aura's identity, [concept images](docs/assets/concepts/) for design explorations, and [diagrams](docs/assets/diagrams/) for technical illustrations.
+Revision-specific renders and drawings live beside their [hardware models](hardware/prototypes/pebble/).

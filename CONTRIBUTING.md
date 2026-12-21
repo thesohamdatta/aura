@@ -42,14 +42,9 @@ To contribute code or hardware designs:
 - **AI/Backend:** Better prompts, support for new LLMs/vision models, edge inference.
 - **Documentation:** Clarity improvements, error fixes, translations.
 
-## Module-Specific Setup Guides
+## Project areas
 
-Before contributing to a specific part of the project, read its dedicated documentation:
-- [Firmware Setup Guide](docs/guides/firmware-setup.md) · [Firmware README](firmware/readme.md)
-- [Backend Setup Guide](docs/guides/backend-setup.md) · [Backend README](backend/README.md)
-- [Mobile App Setup Guide](docs/guides/app-setup.md) · [App README](app/README.md)
-- [Hardware](hardware/README.md)
-- [Root README](README.MD)
+Find setup instructions and component status in the [repository map](REPO_MAP.md).
 
 ## Code of Conduct
 
@@ -63,4 +58,3 @@ By participating in this project, you agree to abide by our [Code of Conduct](CO
 ## Questions?
 
 Open an issue or DM a maintainer on GitHub.
-

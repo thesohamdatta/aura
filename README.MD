@@ -1,87 +1,35 @@
 <div align="center">
 
-<img src="Assets/hero/aura-ascii-gold.png" alt="Aura" width="100%"/>
+<img src="docs/assets/brand/aura-ascii-gold.png" alt="Aura" width="360"/>
 
-[![License](https://img.shields.io/badge/LICENSE-MIT-171717?style=for-the-badge&labelColor=f7c600&color=171717)](LICENSE)
-[![Hardware](https://img.shields.io/badge/HARDWARE-OPEN-171717?style=for-the-badge&labelColor=f7c600&color=171717)](hardware/)
-[![Backend](https://img.shields.io/badge/BACKEND-FASTAPI-171717?style=for-the-badge&labelColor=f7c600&color=171717)](backend/)
-[![App](https://img.shields.io/badge/APP-ANDROID-171717?style=for-the-badge&labelColor=f7c600&color=171717)](app/)
+**A screenless, open-source pendant for revisiting conversations.**
 
-<br/>
+<img src="docs/assets/concepts/hero%20image%202.png" alt="Mint-green Aura pendant worn on a cord over a black shirt" width="640"/>
 
-**Aura is an open-source AI pendant you wear around your neck.**
+*Aura wearable concept, shown at chest height.*
 
 </div>
 
----
+## From microphone to memory
 
-## SYSTEM OVERVIEW
+Aura uses the microphone on the Seeed Studio XIAO ESP32-S3 Sense to capture audio.
+The firmware sends that audio over Bluetooth Low Energy. The FastAPI backend provides transcription, conversation storage, and memory retrieval.
 
-| Layer | Implementation |
-|---|---|
-| `PENDANT` | XIAO ESP32-S3 Sense |
-| `SENSORS` | Digital PDM microphone + OV2640 camera |
-| `BACKEND` | FastAPI + four-layer AI pipeline |
-| `APP` | Android companion app |
-| `HARDWARE` | Printable, open enclosure |
+The Android companion is under development. Its role is to relay audio and let the wearer revisit conversations.
+See the [app status](app/README.md) for what is available in this checkout.
 
-<div align="center">
+## Consumer enclosure
 
-`AUDIO` ──► `CONTEXT` ──► `MEMORY` ──► `RECALL`
+Pebble P1 is the camera-free enclosure design for the consumer version. Physical fit still needs a bench check.
+The [hardware guide](hardware/prototypes/pebble/p1/README.md) includes the assembly, printable parts, and unpowered fit checks.
 
-</div>
+## Explore the project
 
-## WHAT WORKS
+| Area | Entry point |
+| --- | --- |
+| Firmware | [Board setup and flashing](firmware/readme.md) |
+| Backend | [Service setup](backend/README.md) |
+| Android | [Companion app status](app/README.md) |
+| Hardware | [Enclosure revisions and build files](hardware/README.md) |
 
-| Component | Open |
-|---|---|
-| Flash the pendant | [`firmware/`](firmware/) |
-| Run the backend | [`backend/`](backend/) |
-| Build the Android app | [`app/`](app/) |
-| Print the case | [`hardware/CASE.stl`](hardware/CASE.stl) |
-
-## START HERE
-
-| You want to | Read |
-|---|---|
-| Flash the pendant | [`firmware/readme.md`](firmware/readme.md) |
-| Run the backend | [`backend/README.md`](backend/README.md) |
-| Build the Android app | [`app/README.md`](app/README.md) |
-| Print the enclosure | [`hardware/README.md`](hardware/README.md) |
-
-## HOW THE STACK FITS
-
-The pendant streams audio and frames over Wi-Fi. The backend converts them into searchable memory. The app lets you ask that memory questions.
-
-## HARDWARE
-
-Off-the-shelf parts. Printable case. No proprietary enclosure.
-
-| Piece | Specification |
-|---|---|
-| MCU | XIAO ESP32-S3 Sense |
-| Microphone | Digital PDM |
-| Camera | OV2640 |
-| Wireless | Wi-Fi 2.4 GHz + Bluetooth Low Energy 5.0 |
-| Enclosure | [`hardware/CASE.stl`](hardware/CASE.stl) |
-
-**Estimated bill of materials:** around $50 USD.
-
-Component details and assembly notes live in [`hardware/README.md`](hardware/README.md).
-
-## OPEN SOURCE
-
-Aura is MIT licensed .
-
-- [Contributing](CONTRIBUTING.md)
-- [Code of Conduct](CODE_OF_CONDUCT.md)
-- [Security](SECURITY.md)
-- [License](LICENSE)
-
----
-
-<div align="center">
-
-[STAR ON GITHUB](https://github.com/thesohamdatta/aura) · [REPORT A VULNERABILITY](SECURITY.md) · [MIT](LICENSE)
-
-</div>
+[Repository map](REPO_MAP.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [MIT license](LICENSE)

@@ -134,24 +134,16 @@
     "workflow-pack"
   ],
   "managedFiles": [
-    ".claude/skills/aura/SKILL.md",
-    ".agents/skills/aura/SKILL.md",
-    ".agents/skills/aura/agents/openai.yaml",
     ".claude/identity.json",
     ".codex/config.toml",
     ".codex/AGENTS.md",
     ".codex/agents/explorer.toml",
     ".codex/agents/reviewer.toml",
     ".codex/agents/docs-researcher.toml",
-    ".claude/homunculus/instincts/inherited/aura-instincts.yaml",
-    ".claude/commands/design-system-update.md",
-    ".claude/commands/documentation-update.md"
+    ".claude/homunculus/instincts/inherited/aura-instincts.yaml"
   ],
   "packageFiles": {
     "runtime-core": [
-      ".claude/skills/aura/SKILL.md",
-      ".agents/skills/aura/SKILL.md",
-      ".agents/skills/aura/agents/openai.yaml",
       ".claude/identity.json",
       ".codex/config.toml",
       ".codex/AGENTS.md",
@@ -160,16 +152,10 @@
       ".codex/agents/docs-researcher.toml",
       ".claude/homunculus/instincts/inherited/aura-instincts.yaml"
     ],
-    "workflow-pack": [
-      ".claude/commands/design-system-update.md",
-      ".claude/commands/documentation-update.md"
-    ]
+    "workflow-pack": []
   },
   "moduleFiles": {
     "runtime-core": [
-      ".claude/skills/aura/SKILL.md",
-      ".agents/skills/aura/SKILL.md",
-      ".agents/skills/aura/agents/openai.yaml",
       ".claude/identity.json",
       ".codex/config.toml",
       ".codex/AGENTS.md",
@@ -178,27 +164,9 @@
       ".codex/agents/docs-researcher.toml",
       ".claude/homunculus/instincts/inherited/aura-instincts.yaml"
     ],
-    "workflow-pack": [
-      ".claude/commands/design-system-update.md",
-      ".claude/commands/documentation-update.md"
-    ]
+    "workflow-pack": []
   },
   "files": [
-    {
-      "moduleId": "runtime-core",
-      "path": ".claude/skills/aura/SKILL.md",
-      "description": "Repository-specific Claude Code skill generated from git history."
-    },
-    {
-      "moduleId": "runtime-core",
-      "path": ".agents/skills/aura/SKILL.md",
-      "description": "Codex-facing copy of the generated repository skill."
-    },
-    {
-      "moduleId": "runtime-core",
-      "path": ".agents/skills/aura/agents/openai.yaml",
-      "description": "Codex skill metadata so the repo skill appears cleanly in the skill interface."
-    },
     {
       "moduleId": "runtime-core",
       "path": ".claude/identity.json",
@@ -233,41 +201,17 @@
       "moduleId": "runtime-core",
       "path": ".claude/homunculus/instincts/inherited/aura-instincts.yaml",
       "description": "Continuous-learning instincts derived from repository patterns."
-    },
-    {
-      "moduleId": "workflow-pack",
-      "path": ".claude/commands/design-system-update.md",
-      "description": "Workflow command scaffold for design-system-update."
-    },
-    {
-      "moduleId": "workflow-pack",
-      "path": ".claude/commands/documentation-update.md",
-      "description": "Workflow command scaffold for documentation-update."
     }
   ],
-  "workflows": [
-    {
-      "command": "design-system-update",
-      "path": ".claude/commands/design-system-update.md"
-    },
-    {
-      "command": "documentation-update",
-      "path": ".claude/commands/documentation-update.md"
-    }
-  ],
+  "workflows": [],
   "adapters": {
     "claudeCode": {
-      "skillPath": ".claude/skills/aura/SKILL.md",
       "identityPath": ".claude/identity.json",
-      "commandPaths": [
-        ".claude/commands/design-system-update.md",
-        ".claude/commands/documentation-update.md"
-      ]
+      "commandPaths": []
     },
     "codex": {
       "configPath": ".codex/config.toml",
-      "agentsGuidePath": ".codex/AGENTS.md",
-      "skillPath": ".agents/skills/aura/SKILL.md"
+      "agentsGuidePath": ".codex/AGENTS.md"
     }
   }
 }
