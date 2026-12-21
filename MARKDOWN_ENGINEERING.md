@@ -80,7 +80,7 @@ Do not invent a missing file to satisfy a link. Fix or remove the link.
 3. **Plan**: order fixes by cross-file blast radius.
 4. **Edit**: make the smallest coherent diff.
 5. **Verify**: rerun the gate and link checks.
-6. **Log**: append durable lessons to [LEARNINGS.md](LEARNINGS.md).
+6. **Log**: append durable lessons to the [maintenance log](docs/maintenance/learnings.md).
 7. **Commit**: use `docs(<file>): <imperative>`.
 
 ## Quality Gate
@@ -91,7 +91,7 @@ Run:
 python scripts/docs/check_markdown.py
 ```
 
-The checker covers heading depth, sentence length, banned terms, sentence openers, frontmatter, and internal links.
+The checker covers heading depth, sentence length, banned terms, sentence openers, and skill frontmatter. Verify local links against the working tree separately.
 
 Manual review still covers:
 
@@ -128,7 +128,7 @@ When one document changes:
 2. Keep the changed claim in its owner.
 3. Replace repeated text with a link.
 4. Update navigation when paths change.
-5. Record drift or a new rule in LEARNINGS.md.
+5. Record drift or a new rule in the maintenance log.
 
 ## Sub-Agents
 
